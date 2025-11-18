@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kazdov.eth – Web3 Portfolio</title>
+  <meta name="description"
+  content="kazdov.eth – Software engineer learning Solidity and Web3. Background in Python & Ruby on Rails, exploring smart contracts, security patterns and privacy-first blockchain tech." />
+
+  <meta name="author" content="Juan Cruz Dovzak" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="kazdov.eth – Web3 & Solidity in Progress" />
+  <meta property="og:description"
+        content="Portfolio of kazdov – learning Solidity, building small contracts and exploring security-focused blockchain development." />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background: #000000;
+      color: #ffffff;
+      font-family: "Monaco", "Courier New", monospace;
+      overflow-x: hidden;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #000000;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #00ff41;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #c628fc;
+    }
+  </style>
+</head>
+<body>
+  <div class="min-h-screen bg-black text-white overflow-x-hidden font-mono relative">
+    <!-- Animated squares background -->
+    <svg
+      class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-40"
+      viewBox="0 0 1000 1000"
+      preserveAspectRatio="xMidYMid slice"
+    >
+      <defs>
+        <style>
+          @keyframes pop1 {
+            0%, 100% { transform: scale(0); opacity: 0; }
+            50% { transform: scale(1); opacity: 0.7; }
+          }
+          @keyframes pop2 {
+            0%, 100% { transform: scale(0); opacity: 0; }
+            50% { transform: scale(1); opacity: 0.6; }
+          }
+          @keyframes pop3 {
+            0%, 100% { transform: scale(0); opacity: 0; }
+            50% { transform: scale(1); opacity: 0.5; }
+          }
+          .pop-square-1 { animation: pop1 5s ease-in-out infinite; }
+          .pop-square-2 { animation: pop2 6s ease-in-out infinite 0.5s; }
+          .pop-square-3 { animation: pop3 5.5s ease-in-out infinite 1s; }
+          .pop-square-4 { animation: pop1 6.5s ease-in-out infinite 0.3s; }
+          .pop-square-5 { animation: pop2 5.8s ease-in-out infinite 0.8s; }
+          .pop-square-6 { animation: pop3 6.2s ease-in-out infinite 0.2s; }
+          .pop-square-7 { animation: pop1 5.5s ease-in-out infinite 1.2s; }
+          .pop-square-8 { animation: pop2 6.5s ease-in-out infinite 0.7s; }
+        </style>
+      </defs>
+
+      <rect x="100" y="100" width="80" height="80" fill="none" stroke="#00ff41" stroke-width="2" class="pop-square-1" />
+      <rect x="300" y="200" width="60" height="60" fill="none" stroke="#c628fc" stroke-width="2" class="pop-square-2" />
+      <rect x="600" y="150" width="100" height="100" fill="none" stroke="#00ff41" stroke-width="1.5" class="pop-square-3" />
+      <rect x="150" y="500" width="70" height="70" fill="none" stroke="#c628fc" stroke-width="2" class="pop-square-4" />
+      <rect x="700" y="400" width="90" height="90" fill="none" stroke="#00ff41" stroke-width="2" class="pop-square-5" />
+      <rect x="400" y="650" width="75" height="75" fill="none" stroke="#c628fc" stroke-width="1.5" class="pop-square-6" />
+      <rect x="200" y="800" width="85" height="85" fill="none" stroke="#00ff41" stroke-width="2" class="pop-square-7" />
+      <rect x="750" y="750" width="70" height="70" fill="none" stroke="#c628fc" stroke-width="2" class="pop-square-8" />
+      <rect x="500" y="300" width="65" height="65" fill="none" stroke="#00ff41" stroke-width="2" class="pop-square-1" />
+      <rect x="850" y="200" width="80" height="80" fill="none" stroke="#c628fc" stroke-width="1.5" class="pop-square-2" />
+      <rect x="50" y="400" width="60" height="60" fill="none" stroke="#00ff41" stroke-width="2" class="pop-square-3" />
+      <rect x="600" y="700" width="95" height="95" fill="none" stroke="#c628fc" stroke-width="2" class="pop-square-4" />
+    </svg>
+
+    <div class="relative z-10">
+      <!-- HERO -->
+      <section class="h-screen flex items-center justify-center px-12 py-24">
+        <div class="max-w-3xl text-center">
+          <div class="text-lime-400 text-sm tracking-widest mb-6 animate-pulse">
+            {'>>'} INITIALIZING PROTOCOL
+          </div>
+          <h1
+            class="text-7xl font-bold mb-8 leading-tight text-lime-400"
+            style="text-shadow: 0 0 20px #00ff41;"
+          >
+            KAZDOV
+          </h1>
+          <p class="text-purple-400 text-xl mb-8 leading-relaxed font-light tracking-wide">
+            Solidity & Web3 Developer (in progress) | Backend Engineer | Cryptography Enthusiast
+          </p>
+          <p class="text-gray-300 text-lg mb-10 leading-relaxed">
+            Currently transitioning from traditional backend development (Ruby on Rails & Python)
+            into the Web3 ecosystem — with a growing focus on smart contract development, protocol
+            architecture and zero-knowledge systems.
+          </p>
+          <a
+            href="#projects"
+            class="px-8 py-3 bg-lime-500 text-black font-bold text-sm tracking-widest hover:bg-purple-500 hover:text-white transition border-2 border-lime-400 inline-block"
+          >
+            {'>'} VIEW PROJECTS
+          </a>
+        </div>
+      </section>
+
+      <!-- WHO I AM -->
+      <section id="about" class="min-h-screen flex items-center justify-center px-12 py-20">
+        <div class="max-w-3xl text-center">
+          <h2
+            class="text-5xl font-bold mb-12 text-purple-400"
+            style="text-shadow: 0 0 15px #c628fc;"
+          >
+            WHO_I_AM();
+          </h2>
+          <div class="mb-12 mx-auto">
+            <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+              I’m Juan, online as <span class="text-lime-400 font-semibold">kazdov</span>.
+              I build at the intersection of <span class="text-purple-300">Solidity, backend and security</span>.
+              My background is Python, Ruby on Rails and AWS, and I’m now going all-in on the Ethereum ecosystem.
+            </p>
+            <p class="text-gray-300 text-lg leading-relaxed">
+              I care about contracts that are simple to reason about, explicit in their invariants
+              and honest about what they guarantee. If a protocol can’t be understood by reading
+              the code, I treat that as a bug.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 justify-center">
+            <div class="border border-lime-500 p-4 hover:border-purple-500 hover:bg-purple-500/5 transition">
+              <h3 class="text-lime-400 font-bold text-sm tracking-widest mb-2">SMART CONTRACTS</h3>
+              <p class="text-gray-400 text-xs">Solidity • EVM basics • governance-style patterns</p>
+            </div>
+            <div class="border border-lime-500 p-4 hover:border-purple-500 hover:bg-purple-500/5 transition">
+              <h3 class="text-lime-400 font-bold text-sm tracking-widest mb-2">BACKEND</h3>
+              <p class="text-gray-400 text-xs">Python • Ruby on Rails • PostgreSQL • clean APIs</p>
+            </div>
+            <div class="border border-lime-500 p-4 hover:border-purple-500 hover:bg-purple-500/5 transition">
+              <h3 class="text-lime-400 font-bold text-sm tracking-widest mb-2">CLOUD & DEVOPS</h3>
+              <p class="text-gray-400 text-xs">AWS (Lambda, RDS, S3, IAM) • Docker • Linux</p>
+            </div>
+            <div class="border border-lime-500 p-4 hover:border-purple-500 hover:bg-purple-500/5 transition">
+              <h3 class="text-lime-400 font-bold text-sm tracking-widest mb-2">SECURITY MINDSET</h3>
+              <p class="text-gray-400 text-xs">Thinking in attack surfaces, invariants and safe patterns</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT I'M DOING NOW -->
+      <section id="doing" class="min-h-screen flex items-center justify-center px-12 py-20">
+        <div class="max-w-3xl w-full text-center">
+          <h2
+            class="text-5xl font-bold mb-12 text-lime-400"
+            style="text-shadow: 0 0 15px #00ff41;"
+          >
+            CURRENT_MISSION();
+          </h2>
+
+          <div class="space-y-8 text-left">
+            <div class="border-b border-purple-500/30 pb-6">
+              <h3 class="text-purple-400 font-bold text-lg mb-3 tracking-wide">
+                ◆ Governance & Voting
+              </h3>
+              <p class="text-gray-400 text-base leading-relaxed">
+                Practicing on-chain decision logic: candidates as structs,
+                <span class="text-lime-300">mapping(address =&gt; bool)</span> to prevent double-voting,
+                and owner-controlled flows.
+              </p>
+            </div>
+            <div class="border-b border-purple-500/30 pb-6">
+              <h3 class="text-purple-400 font-bold text-lg mb-3 tracking-wide">
+                ◇ Balances & Accounting
+              </h3>
+              <p class="text-gray-400 text-base leading-relaxed">
+                Simple bank-style contracts to train safe balance handling, clear state changes
+                and <code class="text-lime-300">require</code>-based validation.
+              </p>
+            </div>
+            <div class="border-b border-purple-500/30 pb-6">
+              <h3 class="text-purple-400 font-bold text-lg mb-3 tracking-wide">
+                ▲ Foundations & Patterns
+              </h3>
+              <p class="text-gray-400 text-base leading-relaxed">
+                Rewriting small contracts as I learn more about patterns, gas usage and how
+                attackers might think. Goal: become a solid junior engineer with real intuition,
+                not just copy-paste skills.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHAT I'M LOOKING FOR -->
+      <section id="looking" class="min-h-screen flex items-center justify-center px-12 py-20">
+        <div class="max-w-3xl w-full text-center">
+          <h2
+            class="text-5xl font-bold mb-12 text-purple-400"
+            style="text-shadow: 0 0 15px #c628fc;"
+          >
+            SEEKING();
+          </h2>
+          <p class="text-gray-300 text-lg mb-12 leading-relaxed">
+            I’m looking for a <span class="text-lime-300 font-semibold">junior Solidity / smart contract role</span>
+            where I can write and review real contracts, learn from experienced engineers and contribute to
+            systems that actually move value on-chain.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 justify-center">
+            <div class="border border-purple-500 p-4 text-center hover:bg-purple-500/10 transition">
+              <h3 class="text-purple-400 font-bold text-sm tracking-widest mb-1">REAL PROTOCOLS</h3>
+              <p class="text-gray-400 text-xs">Teams shipping on Ethereum (L1/L2) with real users.</p>
+            </div>
+            <div class="border border-purple-500 p-4 text-center hover:bg-purple-500/10 transition">
+              <h3 class="text-purple-400 font-bold text-sm tracking-widest mb-1">SECURITY & QUALITY</h3>
+              <p class="text-gray-400 text-xs">Code reviews, tests and serious risk thinking.</p>
+            </div>
+            <div class="border border-purple-500 p-4 text-center hover:bg-purple-500/10 transition">
+              <h3 class="text-purple-400 font-bold text-sm tracking-widest mb-1">LEARNING CULTURE</h3>
+              <p class="text-gray-400 text-xs">People who teach, document and share context.</p>
+            </div>
+            <div class="border border-purple-500 p-4 text-center hover:bg-purple-500/10 transition">
+              <h3 class="text-purple-400 font-bold text-sm tracking-widest mb-1">LONG-TERM IMPACT</h3>
+              <p class="text-gray-400 text-xs">Projects that want to persist and be alive in 5+ years.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="min-h-screen flex items-center justify-center px-12 py-20">
+        <div class="w-full max-w-5xl text-center">
+          <h2
+            class="text-5xl font-bold mb-12 text-lime-400"
+            style="text-shadow: 0 0 15px #00ff41;"
+          >
+            PROJECTS[];
+          </h2>
+
+          <div class="grid md:grid-cols-3 gap-8">
+            <div class="border-2 border-lime-500 p-6 hover:border-purple-500 hover:bg-black/50 transition group">
+              <h3 class="text-purple-400 font-bold text-xl mb-4 group-hover:text-lime-400 transition text-center">
+                Voting Contract
+              </h3>
+              <p class="text-gray-300 mb-6 text-sm leading-relaxed text-center">
+                On-chain voting system using structs, mappings and owner-controlled lifecycle
+                to train governance-style logic.
+              </p>
+              <div class="flex flex-wrap gap-2 justify-center">
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Solidity</span>
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Governance</span>
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">EVM</span>
+              </div>
+            </div>
+
+            <div class="border-2 border-lime-500 p-6 hover:border-purple-500 hover:bg-black/50 transition group">
+              <h3 class="text-purple-400 font-bold text-xl mb-4 group-hover:text-lime-400 transition text-center">
+                SimpleBank
+              </h3>
+              <p class="text-gray-300 mb-6 text-sm leading-relaxed text-center">
+                Minimal banking logic for balances, deposits and withdrawals, focused on safe state
+                updates and predictable behavior.
+              </p>
+              <div class="flex flex-wrap gap-2 justify-center">
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Balances</span>
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Security</span>
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Practice</span>
+              </div>
+            </div>
+
+            <div class="border-2 border-lime-500 p-6 hover:border-purple-500 hover:bg-black/50 transition group">
+              <h3 class="text-purple-400 font-bold text-xl mb-4 group-hover:text-lime-400 transition text-center">
+                Learning Playground
+              </h3>
+              <p class="text-gray-300 mb-6 text-sm leading-relaxed text-center">
+                A growing collection of small contracts and experiments as I deepen my understanding
+                of Solidity, the EVM and good patterns.
+              </p>
+              <div class="flex flex-wrap gap-2 justify-center">
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Work in progress</span>
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Patterns</span>
+                <span class="text-xs px-3 py-1 border border-lime-400 text-lime-300 font-mono">Experiments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="min-h-screen flex items-center justify-center px-12 py-20">
+        <div class="max-w-2xl text-center">
+          <h2
+            class="text-5xl font-bold mb-10 text-purple-400"
+            style="text-shadow: 0 0 15px #c628fc;"
+          >
+            CONTACT_ME();
+          </h2>
+          <p class="text-gray-300 text-lg mb-12 leading-relaxed border border-lime-500 p-8">
+            If you’re building something on Ethereum and need someone junior who learns fast,
+            writes clean code and cares about security, let’s talk.
+          </p>
+          <a
+            href="mailto:juandovzak@gmail.com"
+            class="px-10 py-4 bg-purple-500 text-black font-bold text-sm tracking-widest hover:bg-lime-400 transition border-2 border-purple-500 mb-16 inline-block"
+          >
+            {'>'} SEND_EMAIL();
+          </a>
+
+          <div class="flex justify-center gap-8 text-2xl">
+            <a href="https://github.com/OriginalKazdov" class="text-lime-400 hover:text-purple-400 transition" title="GitHub">◇</a>
+            <a href="https://x.com/kazdoveth" class="text-lime-400 hover:text-purple-400 transition" title="X (Twitter)">◆</a>
+            <a href="https://www.linkedin.com/in/juancruzdovzak" class="text-lime-400 hover:text-purple-400 transition" title="LinkedIn">▲</a>
+            <a href="#" class="text-lime-400 hover:text-purple-400 transition" title="Go Up">◈</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Scanline effect overlay -->
+    <div
+      class="fixed inset-0 pointer-events-none z-50 opacity-5"
+      style="background-image: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255,255,255,.03) 2px, rgba(255,255,255,.03) 4px);"
+    ></div>
+  </div>
+</body>
+</html>
